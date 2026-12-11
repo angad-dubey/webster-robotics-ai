@@ -22,13 +22,20 @@ The production website is generated in `dist`. Deploy that directory to any stat
 
 ## GitHub Pages
 
-Live website: <https://angaddubey10.github.io/webster-robotics-ai/>
+Live website: <https://websterai.in/>
 
 Pushes to `main` automatically build and publish the site using the [Pages workflow](.github/workflows/deploy-pages.yml). The workflow can also be started manually from the repository's Actions tab.
 
 GitHub Pages must use **GitHub Actions** as its deployment source in the repository's **Settings > Pages**.
 
-The [Vite configuration](vite.config.js) sets the base path to `/webster-robotics-ai/` so scripts, styles, and illustrations load correctly on the project site. The same path appears in the local development and preview URLs. Update it if the repository name or hosting path changes.
+The [Vite configuration](vite.config.js) uses the root base path `/` for the custom domain. GitHub Pages must have `websterai.in` configured as its custom domain; the original GitHub Pages project URL redirects there.
+
+The domain uses Hostinger DNS with these website records:
+
+- Four `A` records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`.
+- A `CNAME` record for `www` pointing to `angaddubey10.github.io`.
+
+Preserve unrelated MX and TXT records when changing website DNS. Enable **Enforce HTTPS** in GitHub Pages once the domain's certificate is ready. Custom-workflow deployments do not require a repository `CNAME` file.
 
 ## Included
 
