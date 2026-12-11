@@ -34,6 +34,7 @@ The [Vite configuration](vite.config.js) sets the base path to `/webster-robotic
 
 - Responsive desktop and mobile layouts, with a mobile navigation menu.
 - High-contrast reading text, 16px minimum body copy, and larger controls on every screen size.
+- A white, near-black, and blue palette shared by the interface, illustrations, and favicon. Keep normal text contrast at least 4.5:1 when changing these colours.
 - Original SVG robot and project illustrations.
 - Age-group tabs with keyboard navigation and tailored project content.
 - Expandable FAQs and a keyboard-accessible lab planner.
